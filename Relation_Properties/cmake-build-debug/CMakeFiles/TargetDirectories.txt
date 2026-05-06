@@ -1,0 +1,3 @@
+/Users/alexborges/CLionProject/Relation_Properties/cmake-build-debug/CMakeFiles/Relation_Properties.dir
+/Users/alexborges/CLionProject/Relation_Properties/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/alexborges/CLionProject/Relation_Properties/cmake-build-debug/CMakeFiles/rebuild_cache.dir
